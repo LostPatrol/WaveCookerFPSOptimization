@@ -18,6 +18,6 @@ Use two in-game captures of the same scene. The script shares the Plasma Burster
 
 ```powershell
 pwsh -NoProfile -File scripts/New-FpsCover.ps1 -Stock original.png -Optimized performance.png `
-    -Title 'Wave Cooker FPS Optimization' -StockFps 45 -OptimizedFps 120 -FocusX 0.66 `
+    -Title 'Wave Cooker FPS Optimization' -StockFps 46 -OptimizedFps 179 -FocusX 0.66 `
     -Subtitle 'Terrain Impact Effects' -Output docs/images/cover.png
 ```

@@ -6,7 +6,7 @@
 
 A client-side Deep Rock Galactic Pak that reduces terrain impact effects for the Colette Wave Cooker, including Sinusoidal Amplifier. It targets close-range hits on dense Crystal Nucleation ice. Enemy hit effects, the weapon beam, and gameplay use their original behavior.
 
-The cover shows a 4K Sinusoidal Amplifier terrain impact replay capped at 120 FPS. Original averaged 45.0 FPS and Performance averaged 119.5 FPS in this run.
+The cover shows an uncapped 4K Sinusoidal Amplifier terrain impact replay on Crystal Nucleation ice. Original averaged 45.8 FPS and Performance averaged 179.3 FPS across four runs each.
 
 ## Install
 
