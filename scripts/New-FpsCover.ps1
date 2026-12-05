@@ -10,7 +10,8 @@ param(
     [Parameter(Mandatory)][ValidateNotNullOrEmpty()][string]$Title,
     [Parameter(Mandatory)][ValidateRange(0, 999)][int]$StockFps,
     [Parameter(Mandatory)][ValidateRange(0, 999)][int]$OptimizedFps,
-    [ValidateRange(0.0, 1.0)][float]$FocusX
+    [ValidateRange(0.0, 1.0)][float]$FocusX,
+    [string]$Subtitle
 )
 
 $ErrorActionPreference = 'Stop'
@@ -25,6 +26,11 @@ $splitTop = 1030
 $splitBottom = 805
 $titleTop = 61
 $titleHeight = 95
+# Optional scope line fits between the title and the divider.
+$subtitleTop = 178
+$subtitleHeight = 54
+$subtitleDividerGap = 8
+$hasSubtitle = ![string]::IsNullOrWhiteSpace($Subtitle)
 $usePanelCrops = $PSBoundParameters.ContainsKey('FocusX')
 
 # Returns a color with the requested opacity.
@@ -155,6 +161,7 @@ try {
 
     # Fade in below the headline so the divider does not cut through the words.
     $lineStart = $titleTop + $titleHeight
+    if ($hasSubtitle) { $lineStart = $subtitleTop + $subtitleHeight + $subtitleDividerGap }
     $lineEnd = 775
     $startX = [float]($splitTop + ($splitBottom - $splitTop) * $lineStart / $height)
     $endX = [float]($splitTop + ($splitBottom - $splitTop) * $lineEnd / $height)
@@ -201,6 +208,16 @@ try {
         Paint-Type $graphics $titlePath (Ink '#ff7b78') (Ink '#76f58c') 6 ([LinearGradientMode]::Horizontal)
     } finally {
         $titlePath.Dispose()
+    }
+
+    if ($hasSubtitle) {
+        $subtitlePath = Glyphs ($Subtitle.ToUpperInvariant()) 'Impact' $subtitleHeight
+        try {
+            Place $subtitlePath (($width - $subtitlePath.GetBounds().Width) * 0.5) $subtitleTop
+            Paint-Type $graphics $subtitlePath (Ink '#fff1dc') (Ink '#fff1dc') 3.5
+        } finally {
+            $subtitlePath.Dispose()
+        }
     }
 
     Paint-Metric $graphics ([string]$StockFps) 550 '#ff9c94' '#ff4e56'
