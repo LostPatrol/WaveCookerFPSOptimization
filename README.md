@@ -8,6 +8,23 @@ A client-side Deep Rock Galactic Pak that reduces terrain impact effects for the
 
 The cover shows an uncapped 4K Sinusoidal Amplifier terrain impact replay on Crystal Nucleation ice. Original averaged 45.8 FPS and Performance averaged 179.3 FPS across four runs each.
 
+## Average FPS benchmark
+
+**Test setup**　Intel Core i5-12600KF · AMD Radeon RX 9070 XT · Native 4K, Ultra settings · DX12 · VSync off · Uncapped frame rate
+
+**Test scene**　From a fixed camera, simulated weapon hits on 28 Crystal Nucleation ice spikes, replaying 42 impact effects per second for the standard Wave Cooker or 7 for Sinusoidal Amplifier.
+
+| Preset | Standard (avg. FPS) | Sinusoidal Amplifier (avg. FPS) |
+| --- | ---: | ---: |
+| 0 · Original | 93 | 47 |
+| **1 · Balanced (default)** | **110** | **167** |
+| 2 · Performance \* | 181 | 186 |
+| 3 · Performance+ \* | 183 | 186 |
+| 4 · Max FPS \* | 187 | 187 |
+| 5 · iGPU \* | 186 | 187 |
+
+\* Presets 2–5 delivered similar average FPS, possibly because this test setup reached a CPU bottleneck. Higher presets can still improve FPS when impact effects are more demanding or GPU resources are more limited.
+
 ## Install
 
 1. Download the [release ZIP](https://github.com/LostPatrol/WaveCookerFPSOptimization/releases/latest) and add it as a local mod in [MintCat](https://www.mintcat.work/docs/).
