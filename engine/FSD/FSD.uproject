@@ -1,0 +1,7 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "4.27",
+    "Description": "Blueprint authoring for Wave Cooker FPS Optimization.",
+    "Modules": [{"Name": "FSD", "Type": "Runtime", "LoadingPhase": "Default"}],
+    "Plugins": [{"Name": "Niagara", "Enabled": true}]
+}
