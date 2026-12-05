@@ -6,6 +6,8 @@
 
 《深岩银河》纯客户端 Pak，优化柯莱特微波烹调者贴脸命中密集冰汽凝棘时的特效开销。覆盖普通微波和正弦放大器。敌人命中特效、武器光束和游戏机制保持原版行为。
 
+封面数字来自开启 120 FPS 上限的一次 4K 正弦放大器地形命中回放。原版平均 45.0 FPS，性能档平均 119.5 FPS。
+
 ## 安装
 
 1. 下载 [发行版 ZIP](https://github.com/LostPatrol/WaveCookerFPSOptimization/releases/latest)，在 [MintCat](https://www.mintcat.work/docs/) 中作为本地模组添加并应用。
