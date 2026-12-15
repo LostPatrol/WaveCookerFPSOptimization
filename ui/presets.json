@@ -1,0 +1,20 @@
+{
+  "id": "CWC",
+  "mount": "WaveCookerFPSOptimization",
+  "title": ["Wave Cooker FPS Optimization", "微波烹调者帧数优化"],
+  "author": "LostPatrol",
+  "version": "1.0.1",
+  "layout": "presets",
+  "startup": "world",
+  "onCommit": "RefreshWeapons",
+  "initial": 1,
+  "commit": "instant",
+  "stops": [
+    ["Original", "原版", "Use original effects", "使用原版特效"],
+    ["Balanced", "均衡", "Remove terrain impact smoke", "移除地形命中烟雾"],
+    ["Performance", "性能", "Remove terrain impact smoke and lighting", "移除地形命中烟雾和动态灯光"],
+    ["Performance+", "性能+", "Remove smoke and lighting, reduce ash and sparks", "移除烟雾及灯光，减少灰烬和火花"],
+    ["Max FPS", "极致帧率", "Keep only a brief impact spark", "只保留短促的命中火花"],
+    ["iGPU", "我是核显", "Remove all impact visuals", "移除所有命中特效"]
+  ]
+}
